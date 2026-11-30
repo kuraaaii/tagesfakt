@@ -1,0 +1,48 @@
+name: APK bauen
+
+# Baut bei jeder Code-Änderung eine neue APK und legt sie unter "Releases" ab.
+# Neue Fakten (facts/) lösen keinen Build aus: Die lädt die App selbst herunter.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "facts/**"
+      - "**.md"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: APK bauen
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon --stacktrace
+
+      - name: APK umbenennen
+        run: cp app/build/outputs/apk/release/app-release.apk tagesfakt.apk
+
+      - name: Als Release veröffentlichen
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Tagesfakt (neueste Version)
+          body: |
+            Neueste Version, gebaut aus ${{ github.sha }}.
+            Auf dem Handy **tagesfakt.apk** herunterladen und öffnen.
+          files: tagesfakt.apk
+          make_latest: true
+

@@ -1,0 +1,15 @@
+name: Fakten prüfen
+
+on:
+  push:
+    paths:
+      - "facts/**"
+      - "scripts/validate_feed.py"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate_feed.py

@@ -1,0 +1,296 @@
+{
+  "startDate": "2026-11-27",
+  "facts": [
+    {
+      "category": "Natur",
+      "fact": "Auf der Erde gibt es mehr Bäume als Sterne in der Milchstraße.",
+      "lead": "Rund 3 Billionen Bäume stehen etwa 100 bis 400 Milliarden Sternen gegenüber.",
+      "widget": "Es gibt mehr Bäume als Sterne in der Milchstraße.",
+      "widgetSub": "Rund 3 Billionen Bäume, 100–400 Mrd. Sterne.",
+      "text": "Eine große Studie von 2015 hat die Zahl der Bäume weltweit auf etwa 3,04 Billionen geschätzt. Dafür kombinierten die Forschenden Satellitenbilder mit rund 430.000 Baumzählungen vor Ort. Für die Milchstraße gehen gängige Schätzungen von 100 bis 400 Milliarden Sternen aus. Selbst die höchste Schätzung liegt also deutlich unter der Zahl der Bäume.",
+      "points": [
+        "Das sind gut 400 Bäume pro Mensch.",
+        "Seit Beginn der menschlichen Zivilisation hat sich die Zahl der Bäume fast halbiert (rund −46 %).",
+        "Jedes Jahr werden etwa 15 Milliarden Bäume gefällt.",
+        "Frühere Schätzungen lagen bei nur rund 400 Milliarden Bäumen, also fast achtmal zu niedrig."
+      ],
+      "sources": [
+        { "title": "Crowther et al. (2015): Mapping tree density at a global scale", "site": "Nature 525 · nature.com", "url": "https://www.nature.com/articles/nature14967" },
+        { "title": "Milchstraße", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Milchstra%C3%9Fe" }
+      ]
+    },
+    {
+      "category": "Biologie",
+      "fact": "Wombats machen würfelförmigen Kot.",
+      "lead": "Sie sind die einzigen bekannten Tiere, deren Kot Kanten hat.",
+      "widget": "Wombats machen würfelförmigen Kot.",
+      "widgetSub": "Die Kanten formt der Darm, nicht der After.",
+      "text": "Die Ecken entstehen nicht am Ausgang, sondern schon im letzten Abschnitt des Darms. Dort ist die Darmwand in Bändern unterschiedlich steif. Steifere und weichere Bereiche ziehen sich verschieden stark zusammen und drücken den Kot so nach und nach in Würfelform. Ein Forschungsteam hat das 2021 genauer untersucht und im Modell nachgebaut.",
+      "points": [
+        "Ein Wombat setzt pro Tag etwa 80 bis 100 Würfel ab.",
+        "Vermutlich markieren Wombats damit ihr Revier, und Würfel rollen nicht so leicht von Steinen herunter.",
+        "Die erste Studie dazu bekam 2019 den Ig-Nobelpreis für Physik.",
+        "Das Prinzip könnte irgendwann helfen, weiche Materialien in Form zu bringen."
+      ],
+      "sources": [
+        { "title": "Yang et al. (2021): Intestines of non-uniform stiffness mold the corners of wombat feces", "site": "Soft Matter 17 · pubs.rsc.org", "url": "https://pubs.rsc.org/en/content/articlelanding/2021/sm/d0sm01230k" },
+        { "title": "Ig-Nobelpreis: alle Gewinner", "site": "improbable.com", "url": "https://improbable.com/ig/winners/" },
+        { "title": "Wombats", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Wombats" }
+      ]
+    },
+    {
+      "category": "Geschichte",
+      "fact": "Kleopatra lebte näher an der Mondlandung als am Bau der Cheops-Pyramide.",
+      "lead": "Zwischen Pyramide und Kleopatra liegen etwa 2.500 Jahre, zwischen Kleopatra und Apollo 11 nur rund 2.000.",
+      "widget": "Kleopatra lebte näher an der Mondlandung als am Pyramidenbau.",
+      "widgetSub": "Pyramide: um 2560 v. Chr., Kleopatra: † 30 v. Chr.",
+      "text": "Die Cheops-Pyramide wurde um 2560 v. Chr. fertiggestellt. Kleopatra VII. starb im Jahr 30 v. Chr., also rund 2.530 Jahre später. Von ihrem Tod bis zur Mondlandung im Juli 1969 vergingen dagegen nur knapp 2.000 Jahre. Für Kleopatra war die Pyramide damit schon älter, als Kleopatra heute für uns ist.",
+      "points": [
+        "Das alte Ägypten bestand rund 3.000 Jahre, länger als die Zeit von Kleopatra bis heute.",
+        "Kleopatra war die letzte aktive Herrscherin des Ptolemäerreichs, das von einer makedonisch-griechischen Dynastie regiert wurde.",
+        "Nach ihrem Tod wurde Ägypten eine römische Provinz."
+      ],
+      "sources": [
+        { "title": "Cheops-Pyramide", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Cheops-Pyramide" },
+        { "title": "Kleopatra VII.", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Kleopatra_VII." },
+        { "title": "Apollo 11", "site": "NASA · nasa.gov", "url": "https://www.nasa.gov/mission/apollo-11/" }
+      ]
+    },
+    {
+      "category": "Evolution",
+      "fact": "Haie sind älter als Bäume.",
+      "lead": "Haie gibt es seit rund 450 Millionen Jahren, Bäume erst seit etwa 385 Millionen.",
+      "widget": "Haie sind älter als Bäume.",
+      "widgetSub": "Seit rund 450 Mio. Jahren, Bäume erst seit etwa 385 Mio.",
+      "text": "Die ältesten Spuren von Haien sind winzige Hautschuppen aus dem späten Ordovizium, rund 450 Millionen Jahre alt. Der älteste bekannte Baum, Wattieza, wuchs dagegen erst vor etwa 385 Millionen Jahren im heutigen US-Bundesstaat New York. Dazwischen liegen ungefähr 65 Millionen Jahre. Das ist etwa so lang wie die Zeit vom Aussterben der Dinosaurier bis heute.",
+      "points": [
+        "Als die ersten Haie schwammen, waren Pflanzen an Land nur wenige Zentimeter hoch, vor allem Moose und Lebermoose.",
+        "Ob die 450 Millionen Jahre alten Schuppen von echten Haien stammen, ist umstritten. Unstrittige Haischuppen sind rund 420 Millionen Jahre alt, aber auch das ist älter als jeder Baum.",
+        "Wattieza war etwa 8 Meter hoch und hatte keine Blätter, sondern eine Krone aus farnartigen Zweigen.",
+        "Moderne Haie, wie wir sie heute kennen, gibt es erst seit dem Jura, also seit etwa 200 Millionen Jahren."
+      ],
+      "sources": [
+        { "title": "Stein et al. (2007): Giant cladoxylopsid trees resolve the enigma of the Earth’s earliest forest stumps at Gilboa", "site": "Nature 446 · nature.com", "url": "https://www.nature.com/articles/nature05705" },
+        { "title": "Are sharks really older than trees?", "site": "Live Science · livescience.com", "url": "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees" },
+        { "title": "Wattieza", "site": "Wikipedia · en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/Wattieza" }
+      ]
+    },
+    {
+      "category": "Physik",
+      "fact": "Dein Kopf altert schneller als deine Füße.",
+      "lead": "Je weiter du von der Erde weg bist, desto schneller vergeht die Zeit. Messbar ist das schon auf 33 Zentimetern.",
+      "widget": "Dein Kopf altert schneller als deine Füße.",
+      "widgetSub": "Schuld ist die Schwerkraft, messbar schon auf 33 cm.",
+      "text": "Nach Einsteins allgemeiner Relativitätstheorie vergeht die Zeit in einem stärkeren Schwerefeld langsamer. Deine Füße sind etwas näher am Erdmittelpunkt als dein Kopf, also tickt die Zeit dort minimal langsamer. 2010 haben Forschende am US-Institut NIST das mit zwei extrem genauen Atomuhren gezeigt, zwischen denen nur 33 Zentimeter Höhenunterschied lagen. Über ein 79 Jahre langes Leben macht dieser Unterschied etwa 90 Milliardstel Sekunden aus.",
+      "points": [
+        "2022 gelang die Messung sogar innerhalb einer einzigen Wolke aus Atomen, über nur einen Millimeter Höhe.",
+        "GPS-Satelliten müssen den Effekt einrechnen: Ihre Uhren laufen unterm Strich etwa 38 Mikrosekunden pro Tag schneller als auf der Erde.",
+        "Ohne diese Korrektur läge die GPS-Position nach einem Tag schon mehrere Kilometer daneben.",
+        "Spüren kannst du davon nichts. Der Effekt ist winzig, aber real."
+      ],
+      "sources": [
+        { "title": "Chou et al. (2010): Optical Clocks and Relativity", "site": "Science 329 · doi.org", "url": "https://doi.org/10.1126/science.1192720" },
+        { "title": "Bothwell et al. (2022): Resolving the gravitational redshift across a millimetre-scale atomic sample", "site": "Nature 602 · nature.com", "url": "https://www.nature.com/articles/s41586-021-04349-7" },
+        { "title": "Zeitdilatation", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Zeitdilatation" }
+      ]
+    },
+    {
+      "category": "Mensch",
+      "fact": "In dir leben ungefähr so viele Bakterien, wie du Körperzellen hast.",
+      "lead": "Rund 38 Billionen Bakterien stehen etwa 30 Billionen menschlichen Zellen gegenüber. Nicht zehnmal so viele, wie oft behauptet wird.",
+      "widget": "In dir leben etwa so viele Bakterien, wie du Zellen hast.",
+      "widgetSub": "Nicht 10 : 1, sondern ungefähr 1 : 1.",
+      "text": "Lange hieß es, Bakterien im Körper würden die menschlichen Zellen zehn zu eins übertreffen. Diese Zahl ging auf eine grobe Überschlagsrechnung aus den 1970er-Jahren zurück. 2016 hat ein Team vom Weizmann-Institut in Israel neu gerechnet: Ein 70 Kilo schwerer „Referenzmensch“ hat etwa 30 Billionen eigene Zellen und rund 38 Billionen Bakterien. Das Verhältnis liegt also eher bei 1,3 zu 1.",
+      "points": [
+        "Zusammen wiegen all diese Bakterien nur etwa 0,2 Kilogramm.",
+        "Die allermeisten von ihnen leben im Dickdarm.",
+        "Rund 84 % deiner eigenen Zellen sind rote Blutkörperchen.",
+        "Weil die Zahlen so nah beieinander liegen, kann schon ein Toilettengang das Verhältnis zugunsten der menschlichen Zellen kippen."
+      ],
+      "sources": [
+        { "title": "Sender, Fuchs & Milo (2016): Revised Estimates for the Number of Human and Bacteria Cells in the Body", "site": "PLOS Biology · journals.plos.org", "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533" },
+        { "title": "Scientists Bust Myth That Our Bodies Have More Bacteria Than Human Cells", "site": "Scientific American · scientificamerican.com", "url": "https://www.scientificamerican.com/article/scientists-bust-myth-that-our-bodies-have-more-bacteria-than-human-cells/" }
+      ]
+    },
+    {
+      "category": "Geschichte",
+      "fact": "Die Universität Oxford ist älter als das Aztekenreich.",
+      "lead": "In Oxford wurde schon 1096 unterrichtet. Die Azteken gründeten ihre Hauptstadt Tenochtitlán erst 1325.",
+      "widget": "Die Uni Oxford ist älter als das Aztekenreich.",
+      "widgetSub": "Unterricht ab 1096, Tenochtitlán erst 1325.",
+      "text": "Ein genaues Gründungsdatum hat Oxford nicht, aber Unterricht gab es dort spätestens 1096. Richtig wuchs die Universität ab 1167, als König Heinrich II. englischen Studenten verbot, an der Universität Paris zu studieren. Die Mexica, die späteren Azteken, gründeten Tenochtitlán erst 1325 auf einer Insel im Texcoco-See. Das eigentliche Aztekenreich, ein Bund der Städte Tenochtitlán, Texcoco und Tlacopan, entstand sogar erst 1428.",
+      "points": [
+        "Zwischen dem ersten Unterricht in Oxford und der Gründung von Tenochtitlán liegen 229 Jahre.",
+        "Das Aztekenreich endete schon 1521 mit der spanischen Eroberung. Oxford gibt es bis heute.",
+        "Die älteste Universität Europas ist übrigens Bologna, gegründet 1088."
+      ],
+      "sources": [
+        { "title": "What University Is Older Than the Aztec Empire?", "site": "Britannica · britannica.com", "url": "https://www.britannica.com/one-good-fact/what-university-is-older-than-the-aztec-empire" },
+        { "title": "Introduction and history", "site": "University of Oxford · ox.ac.uk", "url": "https://www.ox.ac.uk/about/introduction-and-history" },
+        { "title": "Tenochtitlan", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Tenochtitlan" }
+      ]
+    },
+    {
+      "category": "Weltall",
+      "fact": "Ein Tag auf der Venus dauert länger als ein Jahr auf der Venus.",
+      "lead": "Für eine Drehung um sich selbst braucht sie 243 Erdtage, für eine Runde um die Sonne nur 225.",
+      "widget": "Auf der Venus ist ein Tag länger als ein Jahr.",
+      "widgetSub": "243 Erdtage pro Drehung, 225 pro Sonnenumlauf.",
+      "text": "Die Venus dreht sich so langsam wie kein anderer Planet im Sonnensystem: Eine volle Umdrehung dauert etwa 243 Erdtage. Für einen Umlauf um die Sonne braucht sie dagegen nur rund 225 Erdtage. Dazu kommt, dass sie sich rückwärts dreht, also anders herum als die Erde und die meisten anderen Planeten. Deshalb geht die Sonne auf der Venus im Westen auf und im Osten unter.",
+      "points": [
+        "Von einem Sonnenaufgang zum nächsten vergehen trotzdem „nur“ etwa 117 Erdtage, weil sich Drehung und Umlauf überlagern.",
+        "Außer der Venus dreht sich nur noch Uranus ebenfalls rückwärts.",
+        "Warum die Venus rückwärts rotiert, ist bis heute nicht sicher geklärt.",
+        "Ihre obere Atmosphäre rast dagegen in nur etwa 4 Tagen einmal um den Planeten."
+      ],
+      "sources": [
+        { "title": "All About Venus", "site": "NASA Space Place · spaceplace.nasa.gov", "url": "https://spaceplace.nasa.gov/all-about-venus/" },
+        { "title": "5 Weird Facts About Venus", "site": "Britannica · britannica.com", "url": "https://www.britannica.com/list/5-weird-facts-about-venus" },
+        { "title": "Interesting facts about Venus", "site": "Royal Museums Greenwich · rmg.co.uk", "url": "https://www.rmg.co.uk/explore/interesting-facts-about-venus" }
+      ]
+    },
+    {
+      "category": "Tierwelt",
+      "fact": "Knallkrebse erzeugen mit ihrer Schere Blasen, die fast so heiß werden wie die Oberfläche der Sonne.",
+      "lead": "Beim Zuschnappen entsteht eine Blase, in der für einen winzigen Moment mindestens 5.000 Kelvin herrschen.",
+      "widget": "Knallkrebse machen Blasen, fast so heiß wie die Sonne.",
+      "widgetSub": "Mindestens 5.000 Kelvin, für einen Sekundenbruchteil.",
+      "text": "Knallkrebse, auch Pistolenkrebse genannt, haben eine stark vergrößerte Schere, die sie extrem schnell zuschnappen lassen. Dabei schießt ein Wasserstrahl so schnell heraus, dass dahinter eine Kavitationsblase entsteht. Wenn diese Blase in sich zusammenfällt, gibt es einen lauten Knall und einen winzigen Lichtblitz. Aus diesem Licht schlossen Forschende 2001, dass in der Blase kurz Temperaturen von mindestens 5.000 Kelvin herrschen müssen.",
+      "points": [
+        "Nicht die Schere selbst macht den Knall, sondern die zusammenfallende Blase. Das zeigte eine Studie im Jahr 2000.",
+        "Mit der Druckwelle betäuben Knallkrebse ihre Beute.",
+        "Den Lichtblitz nennt man scherzhaft „Shrimpolumineszenz“. Er ist zu schwach, um ihn mit bloßem Auge zu sehen.",
+        "Kolonien von Knallkrebsen sind so laut, dass sie Unterwasser-Kommunikation und Sonar stören können."
+      ],
+      "sources": [
+        { "title": "Lohse, Schmitz & Versluis (2001): Snapping shrimp make flashing bubbles", "site": "Nature 413 · nature.com", "url": "https://www.nature.com/articles/35097152" },
+        { "title": "Versluis et al. (2000): How snapping shrimp snap: through cavitating bubbles", "site": "Science 289 · doi.org", "url": "https://doi.org/10.1126/science.289.5487.2114" },
+        { "title": "Shrimps spew bubbles as hot as the sun", "site": "Science News · sciencenews.org", "url": "https://www.sciencenews.org/article/shrimps-spew-bubbles-hot-sun" }
+      ]
+    },
+    {
+      "category": "Biologie",
+      "fact": "Es gibt eine Qualle, die theoretisch unsterblich ist.",
+      "lead": "Turritopsis dohrnii kann sich vom erwachsenen Tier zurück in ihr Jugendstadium verwandeln und von vorn beginnen.",
+      "widget": "Es gibt eine Qualle, die theoretisch unsterblich ist.",
+      "widgetSub": "Sie kann sich zurück in ihr Jugendstadium verwandeln.",
+      "text": "Bei den meisten Quallen ist die schwimmende Meduse das letzte Lebensstadium: Sie pflanzt sich fort und stirbt. Turritopsis dohrnii kann stattdessen umkehren, wenn sie gestresst, verletzt, krank oder alt ist. Sie sinkt zu Boden, bildet sich zu einem Polypen zurück und wächst daraus zu einer neuen Kolonie heran. Möglich macht das die Transdifferenzierung, bei der sich spezialisierte Zellen in andere Zelltypen umwandeln.",
+      "points": [
+        "Theoretisch kann sich dieser Kreislauf endlos wiederholen. Deshalb gilt sie als biologisch unsterblich.",
+        "In der Natur sterben trotzdem die meisten, weil sie gefressen werden oder krank werden.",
+        "Die Qualle ist nur etwa 4,5 Millimeter groß, kleiner als dein kleiner Fingernagel.",
+        "Entdeckt wurde die Fähigkeit eher zufällig: Ein Forscher hatte Quallen im Labor vergessen und fand später Polypen statt Medusen."
+      ],
+      "sources": [
+        { "title": "Piraino et al. (1996): Reversing the life cycle: medusae transforming into polyps", "site": "Biological Bulletin 190 · doi.org", "url": "https://doi.org/10.2307/1543022" },
+        { "title": "Immortal jellyfish: the secret to cheating death", "site": "Natural History Museum · nhm.ac.uk", "url": "https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html" },
+        { "title": "Everlasting life: the ‘immortal’ jellyfish", "site": "The Biologist · rsb.org.uk", "url": "https://thebiologist.rsb.org.uk/biologist-features/everlasting-life-the-immortal-jellyfish" }
+      ]
+    },
+    {
+      "category": "Mathe",
+      "fact": "Ein gut gemischtes Kartenspiel liegt fast sicher in einer Reihenfolge, die es noch nie gab.",
+      "lead": "52 Karten lassen sich auf so viele Arten anordnen, dass die Zahl 68 Stellen hat.",
+      "widget": "Gut gemischte Karten liegen fast sicher in neuer Reihenfolge.",
+      "widgetSub": "52 Karten ergeben eine Zahl mit 68 Stellen.",
+      "text": "Für die erste Karte gibt es 52 Möglichkeiten, für die zweite noch 51, für die dritte 50 und so weiter. Multipliziert ergibt das 52! (52 Fakultät), ungefähr eine 8 mit 67 Nullen. Selbst wenn jeder Mensch, der je gelebt hat, sein ganzes Leben lang jede Sekunde ein Kartenspiel gemischt hätte, wäre das nur ein verschwindend kleiner Bruchteil aller Möglichkeiten. Deine Reihenfolge ist deshalb mit an Sicherheit grenzender Wahrscheinlichkeit neu.",
+      "points": [
+        "Zum Vergleich: Seit dem Urknall sind erst rund 435 Billiarden Sekunden vergangen, eine Zahl mit nur 18 Stellen.",
+        "„Gut gemischt“ ist wichtig: Laut einer bekannten Analyse braucht es etwa sieben Riffle-Mischvorgänge, bis ein Kartenspiel wirklich zufällig ist.",
+        "Ein frisch gekauftes Kartenspiel ist sortiert. Neu wird die Reihenfolge erst durch das Mischen."
+      ],
+      "sources": [
+        { "title": "Bayer & Diaconis (1992): Trailing the Dovetail Shuffle to its Lair", "site": "Annals of Applied Probability · doi.org", "url": "https://doi.org/10.1214/aoap/1177005705" },
+        { "title": "Fakultät (Mathematik)", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Fakult%C3%A4t_(Mathematik)" }
+      ]
+    },
+    {
+      "category": "Geschichte",
+      "fact": "Als die Pyramiden von Gizeh gebaut wurden, lebten noch Mammuts.",
+      "lead": "Die letzten Wollhaarmammuts starben erst vor rund 4.000 Jahren, auf der Wrangel-Insel im Nordpolarmeer.",
+      "widget": "Als die Pyramiden gebaut wurden, lebten noch Mammuts.",
+      "widgetSub": "Die letzten starben vor rund 4.000 Jahren.",
+      "text": "Auf dem Festland verschwanden die meisten Wollhaarmammuts gegen Ende der letzten Eiszeit. Eine kleine Gruppe wurde aber vor etwa 10.000 Jahren auf der Wrangel-Insel vor Sibirien vom Festland abgeschnitten, als der Meeresspiegel stieg. Dort überlebten die Tiere noch rund 6.000 Jahre lang. Die Cheops-Pyramide war um 2560 v. Chr. fertig, die letzten Mammuts starben erst um 2000 v. Chr.",
+      "points": [
+        "Die Inselpopulation ging vermutlich auf höchstens acht Tiere zurück, wuchs aber auf mehrere Hundert Mammuts an.",
+        "Auf der St.-Paul-Insel in Alaska hielten sich Mammuts bis vor etwa 5.600 Jahren.",
+        "Warum die letzten Mammuts schließlich ausstarben, ist bis heute nicht geklärt."
+      ],
+      "sources": [
+        { "title": "Vartanyan et al. (1993): Holocene dwarf mammoths from Wrangel Island in the Siberian Arctic", "site": "Nature 362 · nature.com", "url": "https://www.nature.com/articles/362337a0" },
+        { "title": "Wollhaarmammut", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Wollhaarmammut" },
+        { "title": "Woolly mammoths’ extinction wasn’t due to inbreeding", "site": "EarthSky · earthsky.org", "url": "https://earthsky.org/earth/woolly-mammoths-extinction-not-inbreeding" }
+      ]
+    },
+    {
+      "category": "Biologie",
+      "fact": "Bärtierchen haben zehn Tage ungeschützt im Weltall überlebt.",
+      "lead": "2007 flogen die winzigen Tiere auf einem Satelliten mit und waren dem Vakuum und der Strahlung des Alls direkt ausgesetzt.",
+      "widget": "Bärtierchen haben 10 Tage ungeschützt im All überlebt.",
+      "widgetSub": "Vakuum, Kälte und Strahlung inklusive.",
+      "text": "Bärtierchen sind nur 0,1 bis 1,5 Millimeter groß und leben zum Beispiel in feuchtem Moos und Flechten. Weil ihr Lebensraum oft austrocknet, können sie in einen Trockenzustand fallen und darin jahrelang ausharren. Im September 2007 wurden getrocknete Bärtierchen mit der ESA-Mission FOTON-M3 in eine Erdumlaufbahn gebracht und dort zehn Tage lang dem offenen Weltraum ausgesetzt. Das Vakuum allein überlebten sie ohne Unterschied zu Vergleichstieren auf der Erde.",
+      "points": [
+        "Es war das erste Mal, dass Tiere überhaupt ungeschützt im All getestet wurden.",
+        "Einige überlebten sogar zusätzlich die ungefilterte UV-Strahlung der Sonne.",
+        "Zurück auf der Erde konnten sich die Überlebenden ganz normal fortpflanzen.",
+        "Wie sie die hohe UV-Dosis überstanden haben, war selbst für die Forschenden ein Rätsel."
+      ],
+      "sources": [
+        { "title": "Jönsson et al. (2008): Tardigrades survive exposure to space in low Earth orbit", "site": "Current Biology 18 · elib.dlr.de", "url": "https://elib.dlr.de/55523/" },
+        { "title": "‘Water Bears’ Able To Survive Exposure To Vacuum Of Space", "site": "ScienceDaily · sciencedaily.com", "url": "https://www.sciencedaily.com/releases/2008/09/080908135906.htm" },
+        { "title": "Bärtierchen", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/B%C3%A4rtierchen" }
+      ]
+    },
+    {
+      "category": "Kurioses",
+      "fact": "Nintendo wurde 1889 gegründet, als Hersteller von Spielkarten.",
+      "lead": "Lange bevor es Mario gab, verkaufte die Firma aus Kyoto handbemalte japanische Hanafuda-Karten.",
+      "widget": "Nintendo gibt es seit 1889, zuerst als Spielkarten-Firma.",
+      "widgetSub": "Gegründet in Kyoto, mit handbemalten Hanafuda-Karten.",
+      "text": "Fusajiro Yamauchi gründete Nintendo am 23. September 1889 in Kyoto. Die Firma stellte Hanafuda her, japanische Blumenkarten mit 48 Karten pro Spiel. Anfangs wurden die Karten noch von Hand bemalt. Erst in den 1960er-Jahren begann Nintendo, Spielzeug herzustellen, Videospiele kamen noch später.",
+      "points": [
+        "1902 brachte Nintendo als erste Firma in Japan westliche Spielkarten heraus.",
+        "1953 schaffte Nintendo es als erste Firma in Japan, Plastikspielkarten in Massen herzustellen.",
+        "Hanafuda-Karten verkauft Nintendo in Japan bis heute."
+      ],
+      "sources": [
+        { "title": "Company History", "site": "Nintendo · nintendo.co.jp", "url": "https://www.nintendo.co.jp/corporate/en/history/index.html" },
+        { "title": "History of Nintendo", "site": "Wikipedia · en.wikipedia.org", "url": "https://en.wikipedia.org/wiki/History_of_Nintendo" }
+      ]
+    },
+    {
+      "category": "Tierwelt",
+      "fact": "Oktopusse haben drei Herzen und blaues Blut.",
+      "lead": "Zwei Herzen pumpen Blut durch die Kiemen, ein drittes versorgt den restlichen Körper.",
+      "widget": "Oktopusse haben drei Herzen und blaues Blut.",
+      "widgetSub": "Und die meisten Nervenzellen sitzen in den Armen.",
+      "text": "Zwei Kiemenherzen pumpen das Blut durch die Kiemen, wo es Sauerstoff aufnimmt. Das dritte, das Körperherz, pumpt es danach durch den restlichen Körper. Blau ist das Blut, weil Oktopusse Sauerstoff nicht mit eisenhaltigem Hämoglobin transportieren, sondern mit kupferhaltigem Hämocyanin. Das funktioniert vor allem in kaltem, sauerstoffarmem Wasser gut.",
+      "points": [
+        "Beim Schwimmen setzt das Körperherz aus. Deshalb krabbeln Oktopusse meistens lieber.",
+        "Ein Oktopus hat rund 500 Millionen Nervenzellen, etwa zwei Drittel davon in den Armen.",
+        "Die Arme können dadurch teilweise selbstständig tasten und greifen."
+      ],
+      "sources": [
+        { "title": "Kraken", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Kraken" },
+        { "title": "Hämocyanin", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/H%C3%A4mocyanin" }
+      ]
+    },
+    {
+      "category": "Botanik",
+      "fact": "Bananen sind Beeren, Erdbeeren nicht.",
+      "lead": "In der Botanik zählt, wie eine Frucht aus der Blüte entsteht, nicht, wie sie aussieht oder heißt.",
+      "widget": "Bananen sind Beeren, Erdbeeren nicht.",
+      "widgetSub": "Botanisch zählt, wie die Frucht aus der Blüte entsteht.",
+      "text": "Eine Beere ist in der Botanik eine Frucht, deren ganze Fruchtwand fleischig wird und die meist mehrere Samen enthält. Genau das trifft auf Bananen zu, ebenso auf Tomaten, Paprika und Kiwis. Die Erdbeere ist dagegen eine Sammelnussfrucht: Das rote Fruchtfleisch ist eine verdickte Blütenachse. Die eigentlichen Früchte sind die kleinen gelben „Nüsschen“ auf der Oberfläche.",
+      "points": [
+        "Unsere Kulturbananen haben kaum noch Samen. Die dunklen Pünktchen innen sind verkümmerte Samenanlagen.",
+        "Auch Kürbisse, Gurken und Melonen sind Beeren, genauer gesagt Panzerbeeren.",
+        "Himbeeren und Brombeeren sind ebenfalls keine echten Beeren, sondern Sammelsteinfrüchte."
+      ],
+      "sources": [
+        { "title": "Beere", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Beere" },
+        { "title": "Erdbeeren", "site": "Wikipedia · de.wikipedia.org", "url": "https://de.wikipedia.org/wiki/Erdbeeren" }
+      ]
+    }
+  ]
+}

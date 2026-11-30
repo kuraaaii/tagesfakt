@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tagesfakt</string>
+    <string name="widget_name">Tagesfakt</string>
+    <string name="widget_description">Der Fakt des Tages, kurz und knapp.</string>
+</resources>
