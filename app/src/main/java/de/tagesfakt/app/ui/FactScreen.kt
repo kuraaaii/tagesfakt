@@ -34,13 +34,11 @@ import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.windowInsetsBottomHeight
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.PagerState
@@ -84,6 +82,7 @@ import de.tagesfakt.app.data.Fact
 import de.tagesfakt.app.data.FactDay
 import de.tagesfakt.app.data.Source
 import kotlinx.coroutines.launch
+import java.time.LocalDate
 import java.util.Locale
 import kotlin.math.absoluteValue
 
@@ -94,7 +93,12 @@ private val PageSpring = spring<Float>(
 )
 
 @Composable
-fun FactScreen(days: List<FactDay>, modifier: Modifier = Modifier) {
+fun TodayTab(
+    days: List<FactDay>,
+    favorites: Set<LocalDate>,
+    onToggleFavorite: (LocalDate) -> Unit,
+    modifier: Modifier = Modifier,
+) {
     val lastIndex = days.lastIndex
     val pagerState = rememberPagerState(initialPage = lastIndex) { days.size }
     val scope = rememberCoroutineScope()
@@ -142,8 +146,11 @@ fun FactScreen(days: List<FactDay>, modifier: Modifier = Modifier) {
             beyondViewportPageCount = 1,
             key = { days[it].date.toEpochDay() },
         ) { page ->
+            val day = days[page]
             FactPage(
-                day = days[page],
+                day = day,
+                isFavorite = day.date in favorites,
+                onToggleFavorite = { onToggleFavorite(day.date) },
                 playIntro = playIntro && page == lastIndex && revealedPages.add(page),
                 modifier = Modifier.graphicsLayer {
                     // 0 = Seite steht mittig, 1 = Seite ist eine volle Breite weg.
@@ -286,7 +293,13 @@ private fun PageDots(pagerState: PagerState, days: List<FactDay>, onPick: (Int) 
 }
 
 @Composable
-private fun FactPage(day: FactDay, playIntro: Boolean, modifier: Modifier = Modifier) {
+internal fun FactPage(
+    day: FactDay,
+    isFavorite: Boolean,
+    onToggleFavorite: () -> Unit,
+    playIntro: Boolean,
+    modifier: Modifier = Modifier,
+) {
     val fact = day.fact
     Column(
         modifier
@@ -295,7 +308,7 @@ private fun FactPage(day: FactDay, playIntro: Boolean, modifier: Modifier = Modi
             .padding(horizontal = 24.dp)
             .padding(top = 18.dp, bottom = 40.dp)
     ) {
-        Reveal(order = 0, play = playIntro) { FactHeader(fact) }
+        Reveal(order = 0, play = playIntro) { FactHeader(fact, isFavorite, onToggleFavorite) }
         Spacer(Modifier.height(28.dp))
         Reveal(order = 1, play = playIntro) {
             Box(
@@ -311,7 +324,6 @@ private fun FactPage(day: FactDay, playIntro: Boolean, modifier: Modifier = Modi
             Spacer(Modifier.height(32.dp))
             Reveal(order = 3, play = playIntro) { Sources(fact.sources) }
         }
-        Spacer(Modifier.windowInsetsBottomHeight(WindowInsets.navigationBars))
     }
 }
 
@@ -333,20 +345,24 @@ private fun Reveal(order: Int, play: Boolean, content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun FactHeader(fact: Fact) {
+private fun FactHeader(fact: Fact, isFavorite: Boolean, onToggleFavorite: () -> Unit) {
     Column {
-        Text(
-            text = fact.category.uppercase(Locale.GERMAN),
-            color = Palette.Accent,
-            fontSize = 12.sp,
-            fontWeight = FontWeight.SemiBold,
-            letterSpacing = 0.8.sp,
-            modifier = Modifier
-                .clip(RoundedCornerShape(50))
-                .background(Palette.AccentChip)
-                .padding(horizontal = 10.dp, vertical = 6.dp),
-        )
-        Spacer(Modifier.height(16.dp))
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = fact.category.uppercase(Locale.GERMAN),
+                color = Palette.Accent,
+                fontSize = 12.sp,
+                fontWeight = FontWeight.SemiBold,
+                letterSpacing = 0.8.sp,
+                modifier = Modifier
+                    .clip(RoundedCornerShape(50))
+                    .background(Palette.AccentChip)
+                    .padding(horizontal = 10.dp, vertical = 6.dp),
+            )
+            Spacer(Modifier.weight(1f))
+            StarButton(checked = isFavorite, onToggle = onToggleFavorite)
+        }
+        Spacer(Modifier.height(10.dp))
         Text(
             text = fact.fact,
             fontFamily = Grotesk,
@@ -433,7 +449,7 @@ private fun SourceCard(source: Source) {
 }
 
 @Composable
-private fun SectionLabel(text: String) {
+internal fun SectionLabel(text: String) {
     Text(
         text = text.uppercase(Locale.GERMAN),
         color = Palette.Muted,
@@ -506,7 +522,7 @@ private fun RoundButton(
 
 /** Kleiner Federeffekt beim Drücken. */
 @Composable
-private fun Modifier.pressScale(
+internal fun Modifier.pressScale(
     interaction: MutableInteractionSource,
     pressedScale: Float = 0.94f,
 ): Modifier {
@@ -523,7 +539,7 @@ private fun Modifier.pressScale(
 }
 
 @Composable
-private fun Chevron(pointsLeft: Boolean) {
+internal fun Chevron(pointsLeft: Boolean) {
     Canvas(Modifier.size(20.dp)) {
         val s = size.minDimension
         val path = Path().apply {

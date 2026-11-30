@@ -35,6 +35,28 @@ data class Fact(
     val sources: List<Source>,
 )
 
+/**
+ * Merkt sich die Favoriten als Liste von Tagen. Ein Tag zeigt immer denselben Fakt,
+ * weil neue Fakten nur für kommende Tage dazukommen.
+ */
+class FavoritesStore(context: Context) {
+    private val prefs = context.applicationContext
+        .getSharedPreferences("favorites", Context.MODE_PRIVATE)
+
+    fun load(): Set<LocalDate> =
+        prefs.getStringSet(KEY, emptySet()).orEmpty()
+            .mapNotNull { runCatching { LocalDate.parse(it) }.getOrNull() }
+            .toSet()
+
+    fun save(dates: Set<LocalDate>) {
+        prefs.edit().putStringSet(KEY, dates.map { it.toString() }.toSet()).apply()
+    }
+
+    private companion object {
+        const val KEY = "dates"
+    }
+}
+
 /** Ein Tag in der Verlaufsansicht der App. */
 data class FactDay(
     val date: LocalDate,
@@ -69,16 +91,16 @@ class FactBook(
         val from: LocalDate = if (earliest.isAfter(today)) today else earliest
         return generateSequence(from) { it.plusDays(1) }
             .takeWhile { !it.isAfter(today) }
-            .map { date ->
-                FactDay(
-                    date = date,
-                    fact = factFor(date),
-                    relativeLabel = relativeLabel(date, today),
-                    dateLabel = LONG_DATE.format(date),
-                )
-            }
+            .map { date -> dayFor(date, today) }
             .toList()
     }
+
+    fun dayFor(date: LocalDate, today: LocalDate): FactDay = FactDay(
+        date = date,
+        fact = factFor(date),
+        relativeLabel = relativeLabel(date, today),
+        dateLabel = LONG_DATE.format(date),
+    )
 
     private fun relativeLabel(date: LocalDate, today: LocalDate): String =
         when (val diff = ChronoUnit.DAYS.between(date, today)) {

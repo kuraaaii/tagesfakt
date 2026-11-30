@@ -9,12 +9,11 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.glance.appwidget.updateAll
 import androidx.lifecycle.lifecycleScope
 import de.tagesfakt.app.data.FactRepository
-import de.tagesfakt.app.ui.FactScreen
+import de.tagesfakt.app.ui.AppScreen
 import de.tagesfakt.app.ui.TagesfaktTheme
 import de.tagesfakt.app.widget.FactWidget
 import kotlinx.coroutines.launch
@@ -40,7 +39,7 @@ class MainActivity : ComponentActivity() {
                 val date = today
                 val currentBook = book ?: FactRepository.get(this)
                 key(date) {
-                    FactScreen(days = remember(date, currentBook) { currentBook.daysUpTo(date) })
+                    AppScreen(book = currentBook, today = date)
                 }
             }
         }
