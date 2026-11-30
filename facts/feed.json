@@ -1,3 +1,76 @@
 {
-  "facts": []
+  "facts": [
+    {
+      "date": "2026-12-13",
+      "category": "Molekularbiologie",
+      "fact": "Du stellst jeden Tag ungefähr dein eigenes Körpergewicht an ATP her.",
+      "lead": "Laut den US National Institutes of Health setzt jeder Mensch pro Tag etwa sein Körpergewicht an ATP um, obwohl im Körper zu jedem Zeitpunkt nur einige Gramm davon vorhanden sind.",
+      "widget": "Du recycelst täglich dein Körpergewicht an ATP.",
+      "widgetSub": "Im Körper sind davon aber nur rund 5 Gramm.",
+      "text": "ATP ist die Energiewährung der Zelle: Beim Abspalten einer Phosphatgruppe wird Energie frei, aus ATP wird ADP. Speichern lässt sich ATP kaum, deshalb wird ADP sofort wieder aufgeladen, vor allem von der ATP-Synthase in den Mitochondrien. Zu jedem Zeitpunkt stecken im Körper nur grob 5 Gramm ATP. Damit trotzdem täglich so viel umgesetzt werden kann, wie man wiegt, wird jedes Molekül hunderte Male am Tag recycelt. Die genaue Zahl ist eine Schätzung, Lehrtexte nennen Werte von über 500 bis 1500 Mal.",
+      "points": [
+        "Bei einem Marathon wurden nach einer Abschätzung in gut zwei Stunden rund 60 Kilogramm ATP in den Muskeln neu aufgebaut.",
+        "Würde der Körper all sein ATP auf Vorrat halten, müsste er ein Vielfaches seines Gewichts mit sich herumtragen.",
+        "Weil ATP nicht gespeichert wird, läuft seine Herstellung fast im Gleichschritt mit dem Verbrauch."
+      ],
+      "sources": [
+        {
+          "title": "Science Snippet: ATP's Amazing Power",
+          "site": "NIGMS · nigms.nih.gov",
+          "url": "https://www.nigms.nih.gov/biobeat/2022/11/science-snippet-atps-amazing-power"
+        },
+        {
+          "title": "Daily turnover of ATP",
+          "site": "BioNumbers, Harvard · bionumbers.hms.harvard.edu",
+          "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105606"
+        },
+        {
+          "title": "ATP synthase (Buchauszüge)",
+          "site": "Taylor & Francis · taylorandfrancis.com",
+          "url": "https://taylorandfrancis.com/knowledge/Engineering_and_technology/Biomedical_engineering/ATP_synthase"
+        },
+        {
+          "title": "Adenosine triphosphate (ATP)",
+          "site": "Physiopedia · physio-pedia.com",
+          "url": "https://www.physio-pedia.com/Adenosine_triphosphate_(ATP)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "category": "Chemie",
+      "fact": "Helium wurde zuerst auf der Sonne entdeckt und erst 27 Jahre später auf der Erde.",
+      "lead": "Bei einer Sonnenfinsternis am 18. August 1868 sahen Astronomen eine unbekannte gelbe Linie im Sonnenlicht, auf der Erde fand William Ramsay das Gas erst 1895.",
+      "widget": "Helium kannte man von der Sonne, bevor man es hier fand.",
+      "widgetSub": "Sonne 1868, Erde erst 1895.",
+      "text": "Pierre Janssen reiste 1868 nach Indien, um eine totale Sonnenfinsternis mit dem Spektroskop zu beobachten. Er und wenig später der Engländer Norman Lockyer sahen im Sonnenspektrum eine gelbe Linie, die zu keinem bekannten Element passte. Lockyer und der Chemiker Edward Frankland tauften das vermutete Element nach dem griechischen Wort für Sonne, Helios. Viele Chemiker blieben skeptisch, denn niemand hatte das Gas je in der Hand gehabt. Erst 1895 setzte William Ramsay aus dem Uranmineral Cleveit ein Gas frei, dessen Spektrum dieselbe gelbe Linie zeigte.",
+      "points": [
+        "Ramsay suchte eigentlich nach Argon, als er das Mineral mit Säure behandelte, und stieß dabei auf die gelbe Linie.",
+        "Lockyer gelang seine Beobachtung am 20. Oktober 1868, gut zwei Monate nach Janssen.",
+        "Sogar Lockyers Mitstreiter Frankland distanzierte sich später öffentlich von der Entdeckung."
+      ],
+      "sources": [
+        {
+          "title": "150 years since the discovery of Helium",
+          "site": "Science Museum · blog.sciencemuseum.org.uk",
+          "url": "https://blog.sciencemuseum.org.uk/150-years-since-the-discovery-of-helium/"
+        },
+        {
+          "title": "Helium: This Word Brought to You by a Solar Eclipse",
+          "site": "Merriam-Webster · merriam-webster.com",
+          "url": "https://www.merriam-webster.com/wordplay/helium-this-word-brought-to-you-by-a-solar-eclipse"
+        },
+        {
+          "title": "Helium first discovered during 1868 eclipse",
+          "site": "Purdue University · chem.purdue.edu",
+          "url": "https://www.chem.purdue.edu/history/helium.html"
+        },
+        {
+          "title": "Scientist of the Day: Pierre Jules César Janssen",
+          "site": "Linda Hall Library · lindahall.org",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/jules-janssen/"
+        }
+      ]
+    }
+  ]
 }
