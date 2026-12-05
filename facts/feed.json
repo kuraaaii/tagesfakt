@@ -71,6 +71,136 @@
           "url": "https://www.lindahall.org/about/news/scientist-of-the-day/jules-janssen/"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "category": "Weltall",
+      "fact": "Im Durchschnitt ist nicht die Venus der Erde am nächsten, sondern der Merkur.",
+      "lead": "Über die Zeit gemittelt ist Merkur rund 1,04 Astronomische Einheiten von der Erde entfernt, die Venus rund 1,14.",
+      "widget": "Unser nächster Nachbar im Schnitt: Merkur, nicht Venus.",
+      "widgetSub": "Mittlerer Abstand 1,04 AE statt 1,14 AE.",
+      "text": "Die Venus kommt der Erde zwar am nächsten, bis auf etwa 0,28 Astronomische Einheiten. Steht sie aber auf der anderen Seite der Sonne, ist sie rund 1,72 Einheiten weit weg. Merkur kreist so eng um die Sonne, dass er nie richtig weit von irgendeinem Planeten entfernt sein kann. Drei Ingenieure rechneten das 2019 in Physics Today vor und prüften es mit einer Simulation über 10.000 Jahre, die Abweichung zu ihrer Formel lag unter einem Prozent. Lehrbücher hatten bis dahin einfach den kleinsten Abstand zum Maßstab genommen.",
+      "points": [
+        "Merkur ist im Mittel sogar der nächste Planet für jeden der sieben anderen Planeten.",
+        "Laut den Autoren ist er auch der nächste Nachbar von Pluto.",
+        "Die klassische Rechnung wich von der Simulation um bis zu 300 Prozent ab."
+      ],
+      "sources": [
+        {
+          "title": "Venus is not Earth's closest neighbor",
+          "site": "Physics Today · physicstoday.aip.org",
+          "url": "https://physicstoday.aip.org/opinion/venus-is-not-earths-closest-neighbor"
+        },
+        {
+          "title": "Mercury, not Venus, is the closest planet to Earth",
+          "site": "ZME Science · zmescience.com",
+          "url": "https://www.zmescience.com/science/news-science/mercury-earth-closest-21032019"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "category": "Molekularbiologie",
+      "fact": "Du trägst das Gen für die Vitamin-C-Herstellung noch in dir, es ist nur seit Jahrmillionen kaputt.",
+      "lead": "Das Gen für das Enzym GULO ging bei unseren Primaten-Vorfahren vor geschätzt 61 Millionen Jahren verloren und hat sieben seiner zwölf Exons eingebüßt.",
+      "widget": "Dein Vitamin-C-Gen ist da, aber seit Jahrmillionen kaputt.",
+      "widgetSub": "Hunde und Katzen machen ihr Vitamin C selbst.",
+      "text": "Die meisten Wirbeltiere bauen Vitamin C aus Glukose selbst, der letzte Schritt braucht das Enzym L-Gulonolacton-Oxidase, kurz GULO. Beim Menschen liegt das passende Gen noch im Erbgut, ist durch angesammelte Mutationen aber zum Pseudogen geworden. Gorillas, Schimpansen, Orang-Utans und viele Affen tragen denselben Defekt, der Ausfall passierte also bei einem gemeinsamen Vorfahren. Weil diese Tiere viel Obst aßen, fiel der Verlust kaum auf. Eine Hypothese: Die GULO-Reaktion erzeugt Wasserstoffperoxid, ohne sie spart die Zelle also auch oxidativen Stress.",
+      "points": [
+        "Meerschweinchen verloren dieselbe Fähigkeit unabhängig davon, vor rund 14 Millionen Jahren.",
+        "Bei Singvögeln ging das Gen mehrmals verloren und kam mindestens zweimal zurück.",
+        "Knochenfische verloren es schon vor etwa 200 bis 210 Millionen Jahren."
+      ],
+      "sources": [
+        {
+          "title": "The Genetics of Vitamin C Loss in Vertebrates",
+          "site": "PMC · ncbi.nlm.nih.gov",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145266"
+        },
+        {
+          "title": "The Mystery of Vitamin C",
+          "site": "Nature Education Scitable · nature.com",
+          "url": "https://www.nature.com/scitable/topicpage/the-mystery-of-vitamin-c-14167861"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "category": "Sprache",
+      "fact": "„OK“ begann 1839 als Zeitungswitz und steht für eine absichtlich falsche Schreibweise von „all correct“.",
+      "lead": "Am 23. März 1839 schrieb die Boston Morning Post „o.k.“ für „oll korrect“, mitten in einer Mode alberner Abkürzungen.",
+      "widget": "OK war ein Rechtschreibwitz: „oll korrect“.",
+      "widgetSub": "Zuerst gedruckt am 23. März 1839 in Boston.",
+      "text": "In den 1830ern kürzten Bostoner Zeitungen aus Spaß Wendungen ab und schrieben sie dabei auch noch falsch. So wurde „no go“ zu „K.G.“ für „know go“ und „all right“ zu „O.W.“ für „oll wright“. Fast alle dieser Witze starben schnell, nur OK überlebte. Gerettet hat es der Wahlkampf 1840: Martin Van Buren stammte aus Kinderhook, seine Fans nannten ihn „Old Kinderhook“ und gründeten überall „OK Clubs“. Den Ursprung klärte erst der Columbia-Forscher Allen Walker Read in den 1960ern auf.",
+      "points": [
+        "Wegen des Wahlkampfs glaubten viele lange, OK heiße ursprünglich „Old Kinderhook“.",
+        "Eine New Yorker Zeitung meldete 1839 sogar „O.K.K.B.W.P.“ für „one kind kiss before we part“.",
+        "Auch „S.P.“ für „small potatoes“ gehörte zur Mode."
+      ],
+      "sources": [
+        {
+          "title": "How One Man Discovered the Obscure Origins of the Word OK",
+          "site": "Smithsonian Magazine · smithsonianmag.com",
+          "url": "https://www.smithsonianmag.com/smart-news/how-one-man-discovered-the-obscure-origins-of-the-word-ok-180953258/"
+        },
+        {
+          "title": "The Hilarious History of 'OK'",
+          "site": "Merriam-Webster · merriam-webster.com",
+          "url": "https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "category": "Biologie",
+      "fact": "Koalas haben Fingerabdrücke, die selbst unter dem Mikroskop kaum von menschlichen zu unterscheiden sind.",
+      "lead": "Die Linien von Koala und Mensch sind seit mindestens 70 Millionen Jahren getrennt, trotzdem entstanden fast identische Papillarleisten.",
+      "widget": "Koala-Fingerabdrücke sehen fast aus wie deine.",
+      "widgetSub": "Unabhängig entstanden, zum Greifen von Ästen.",
+      "text": "Fingerabdrücke gelten als typisch für höhere Primaten, bei anderen Säugetieren tauchen sie nur vereinzelt auf. Der Anthropologe und Forensiker Maciej Henneberg untersuchte Mitte der 1990er Koalas in einem Wildpark bei Adelaide und veröffentlichte 1997 seine Ergebnisse. Die Leisten an Fingern und Zehen glichen menschlichen im Großen wie im Kleinen. Da der gemeinsame Vorfahr sehr weit zurückliegt, gilt das als konvergente Evolution: Beide Linien mussten greifen und klettern. Henneberg hält es aber für extrem unwahrscheinlich, dass Koala-Abdrücke je an einem Tatort auftauchen.",
+      "points": [
+        "Wombats und Kängurus, nahe Verwandte des Koalas, haben keine Fingerabdrücke.",
+        "Vermutlich helfen die Leisten beim Ertasten und Greifen von Eukalyptuszweigen und Blättern.",
+        "Koalas sind laut NOVA die einzigen Nicht-Primaten mit Fingerabdrücken."
+      ],
+      "sources": [
+        {
+          "title": "Fingerprint homoplasy: Koalas and humans",
+          "site": "University of Adelaide · adelaide.edu.au",
+          "url": "https://digital.library.adelaide.edu.au/items/ad4f9181-6877-4d5b-bcf9-55a0446bd65b/full"
+        },
+        {
+          "title": "Koalas have fingerprints almost identical to ours",
+          "site": "PBS NOVA · pbs.org",
+          "url": "https://www.pbs.org/wgbh/nova/article/koala-fingerprints"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "category": "Technik",
+      "fact": "Die erste Webcam der Welt filmte eine Kaffeekanne.",
+      "lead": "Ab 1991 beobachtete eine Kamera im Trojan Room der Uni Cambridge die Kaffeemaschine, ab November 1993 konnte die ganze Welt im Netz zusehen.",
+      "widget": "Die erste Webcam zeigte eine Kaffeekanne.",
+      "widgetSub": "Cambridge, ab 1993 im Web, bis 2001 online.",
+      "text": "Forscher des Computer Laboratory in Cambridge saßen auf anderen Stockwerken und liefen oft umsonst zur leeren Kanne. Also bauten sie Ende 1991 eine Kamera daneben, Paul Jardetzky und Quentin Stafford-Fraser schrieben die Software dazu. Im November 1993 hängten Dan Gordon und Martyn Johnson das Bild ins gerade entstehende Web. Millionen Menschen schauten sich danach eine Kaffeekanne an. Am 22. August 2001 um 10:54 Uhr wurde die Kamera abgeschaltet, weil das Labor umzog.",
+      "points": [
+        "Die Kanne wurde 2001 bei eBay versteigert und ging für 3.350 Pfund an Spiegel Online.",
+        "Ein Licht beleuchtete die Kanne, damit man sie auch im leeren Labor sah.",
+        "Anfangs lief das Bild nur im Uni-Netz, dreimal pro Minute aktualisiert."
+      ],
+      "sources": [
+        {
+          "title": "The Story of the Trojan Room Coffee Pot",
+          "site": "University of Cambridge · cl.cam.ac.uk",
+          "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
+        },
+        {
+          "title": "Coffee Cam",
+          "site": "MIT Technology Review · technologyreview.com",
+          "url": "https://www.technologyreview.com/2001/06/01/235785/coffee-cam/amp/"
+        }
+      ]
     }
   ]
 }
