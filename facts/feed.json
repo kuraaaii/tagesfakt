@@ -201,6 +201,188 @@
           "url": "https://www.technologyreview.com/2001/06/01/235785/coffee-cam/amp/"
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "category": "Geschichte",
+      "fact": "In den USA wurden 1913 Kinder per Post verschickt.",
+      "lead": "Kurz nach dem Start des Paketdienstes am 1. Januar 1913 schickten Eltern in Ohio ihren acht Monate alten Sohn für 15 Cent Porto zur Großmutter.",
+      "widget": "1913 verschickten US-Eltern Kinder per Post.",
+      "widgetSub": "Ein Baby kostete 15 Cent Porto.",
+      "text": "Am 1. Januar 1913 führte die US-Post den Paketdienst Parcel Post ein, erlaubt waren Pakete bis 11 Pfund. Die Regeln sagten nichts über Menschen, also nutzten einige Eltern die Lücke. Jesse und Mathilda Beagle schickten ihren Sohn James wenige Meilen weit zur Oma und versicherten ihn für 50 Dollar. Die Kinder bekamen Briefmarken an die Kleidung und reisten mit Postboten und Bahnpostbeamten mit. Der Postmaster General verbot das Verschicken von Kindern daraufhin schnell per Vorschrift.",
+      "points": [
+        "Im Februar 1914 reiste die vierjährige May Pierstorff als Post rund 73 Meilen durch Idaho zu ihren Großeltern.",
+        "Das Porto war billiger als eine Bahnfahrkarte.",
+        "Begleitet wurde May von einem Bahnpostbeamten, dem Cousin ihrer Mutter."
+      ],
+      "sources": [
+        {
+          "title": "A Brief History of Children Sent Through the Mail",
+          "site": "Smithsonian Magazine · smithsonianmag.com",
+          "url": "https://www.smithsonianmag.com/smart-news/brief-history-children-sent-through-mail-180959372/"
+        },
+        {
+          "title": "Letter carrier with child in mailbag",
+          "site": "Smithsonian National Postal Museum · postalmuseum.si.edu",
+          "url": "https://postalmuseum.si.edu/object/npm_A.2006-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "category": "Physiologie",
+      "fact": "Deine Hornhaut atmet direkt die Luft, sie hat keine Blutgefäße.",
+      "lead": "Die Hornhaut ist lebendes Gewebe ohne eigene Blutversorgung und holt ihren Sauerstoff bei offenem Auge vor allem aus der Atmosphäre.",
+      "widget": "Deine Hornhaut holt Sauerstoff direkt aus der Luft.",
+      "widgetSub": "Sie hat keine Blutgefäße, damit sie klar bleibt.",
+      "text": "Blutgefäße würden Licht streuen, deshalb ist die Hornhaut gefäßfrei und glasklar. Sauerstoff löst sich bei offenem Auge aus der Luft im Tränenfilm und diffundiert ins Gewebe, ein kleinerer Teil kommt von innen aus dem Kammerwasser. Schließt du die Augen, übernimmt die gut durchblutete Bindehaut der Lider die Versorgung, die Luft fehlt dann. Kontaktlinsen bremsen den Nachschub von außen. Bekommt die Hornhaut auf Dauer zu wenig Sauerstoff, wachsen im schlimmsten Fall Blutgefäße in sie hinein.",
+      "points": [
+        "Der Sauerstoffpartialdruck der Luft liegt auf Meereshöhe bei rund 160 mmHg.",
+        "Moderne Silikon-Hydrogel-Linsen lassen deutlich mehr Sauerstoff durch und verringern das Problem einwachsender Gefäße.",
+        "Auch Haare, Nägel, Zahnschmelz und die äußeren Hautschichten haben keine Blutgefäße."
+      ],
+      "sources": [
+        {
+          "title": "Is there any part of the body that doesn't have blood vessels?",
+          "site": "BBC Science Focus · sciencefocus.com",
+          "url": "https://www.sciencefocus.com/the-human-body/is-there-any-part-of-the-body-that-doesnt-have-blood-vessels/"
+        },
+        {
+          "title": "Evolution of the Critical Oxygen Tension",
+          "site": "Contact Lens Spectrum · clspectrum.com",
+          "url": "https://clspectrum.com/issues/2018/march/evolution-of-the-critical-oxygen-tension/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "category": "Mathe",
+      "fact": "Deine Freunde haben im Schnitt mehr Freunde als du, und das ist reine Mathematik.",
+      "lead": "Der Soziologe Scott Feld zeigte 1991: In einem Schulnetzwerk mit 146 Mädchen hatten 80 weniger Freunde als ihre Freunde im Schnitt, nur 41 mehr.",
+      "widget": "Deine Freunde haben im Schnitt mehr Freunde als du.",
+      "widgetSub": "Das Freundschaftsparadox, belegt seit 1991.",
+      "text": "Der Trick liegt in der Stichprobe: Menschen mit sehr vielen Freunden tauchen in sehr vielen Freundeslisten auf. Wer nach den Freunden seiner Freunde fragt, zählt diese Vielverbundenen also mehrfach mit. Feld beschrieb das 1991 im American Journal of Sociology. Als Beispiel nahm er Daten aus James Colemans Studie über Highschools von 1961. Der Effekt gilt in fast jedem Netzwerk, in dem die Zahl der Kontakte ungleich verteilt ist.",
+      "points": [
+        "In Felds Mini-Beispiel hatten acht Mädchen im Schnitt 2,5 Freundinnen, ihre Freundinnen aber 3,0.",
+        "Bei Twitter haben deine Follower meist mehr Follower als du.",
+        "In Forschungsnetzwerken haben Co-Autoren im Schnitt mehr Publikationen und Zitate als man selbst."
+      ],
+      "sources": [
+        {
+          "title": "Why Your Friends Have More Friends Than You Do",
+          "site": "Fermat's Library · fermatslibrary.com",
+          "url": "https://fermatslibrary.com/s/why-your-friends-have-more-friends-than-you-do"
+        },
+        {
+          "title": "How the Friendship Paradox Makes Your Friends Better Than You Are",
+          "site": "MIT Technology Review · technologyreview.com",
+          "url": "https://www.technologyreview.com/2014/01/14/174587/how-the-friendship-paradox-makes-your-friends-better-than-you-are/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "category": "Geologie",
+      "fact": "Der Gipfel des Mount Everest ist ehemaliger Meeresboden.",
+      "lead": "Ganz oben liegt Kalkstein, der vor rund 450 bis 470 Millionen Jahren am Grund eines warmen, flachen Meeres entstand.",
+      "widget": "Der Everest-Gipfel ist alter Meeresboden.",
+      "widgetSub": "Mit Fossilien von Trilobiten und Seelilien.",
+      "text": "Der Gipfelfels heißt Qomolangma-Kalkstein und stammt aus dem Ordovizium. Er lagerte sich auf dem Schelf am Nordrand des damaligen Indiens ab, im tropischen Tethys-Ozean. Als Indien vor etwa 55 Millionen Jahren mit Asien kollidierte, wurden diese Schichten übereinandergeschoben und gehoben. Heute stehen Bergsteiger auf Gestein voller Bruchstücke von Meerestieren. Hitze und Druck haben den Kalk inzwischen leicht umgewandelt.",
+      "points": [
+        "Im Gestein stecken Reste von Trilobiten, Brachiopoden, Muschelkrebsen und Seelilien.",
+        "Winzige Zahnfossilien namens Conodonten erlauben eine genaue Datierung.",
+        "Dass der Gipfel aus dem Ordovizium stammt, weiß man erst seit den 1970er-Jahren."
+      ],
+      "sources": [
+        {
+          "title": "Summit Limestone",
+          "site": "Montana State University · montana.edu",
+          "url": "https://montana.edu/everest/facts/summit-limestone.html"
+        },
+        {
+          "title": "The Ordovician rocks of Mount Everest",
+          "site": "IUGS Geoheritage · iugs-geoheritage.org",
+          "url": "https://iugs-geoheritage.org/?p=3648"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "category": "Biologie",
+      "fact": "Eine Meeresschnecke klaut Chloroplasten aus Algen und betreibt damit Photosynthese.",
+      "lead": "Die Schnecke Elysia crispata hält gestohlene Chloroplasten in eigenen Hüllen am Leben und übersteht so bis zu vier Monate ohne Futter.",
+      "widget": "Eine Schnecke klaut Chloroplasten und lebt von Licht.",
+      "widgetSub": "Hungert sie, wird sie orange wie Herbstlaub.",
+      "text": "Elysia crispata frisst Algen, verdaut deren Chloroplasten aber nicht vollständig. Ein Harvard-Team um Corey Allard zeigte 2025 in Cell, dass die Schnecke sie in eigene Membranhüllen packt, die Kleptosomen. Die meisten Proteine darin stellt die Schnecke selbst her und hält die Chloroplasten so funktionsfähig. Ein Ionenkanal namens P2X4 reagiert auf ATP und hilft, die Photosynthese zu steuern. Wird das Futter knapp, verschmelzen die Kleptosomen mit Lysosomen, und die Schnecke isst ihre Solarzellen als Notration.",
+      "points": [
+        "Die verwandte Aplysia ohne Chloroplasten starb ohne Futter nach drei bis vier Wochen.",
+        "Nach rund vier Wochen Hungern wird Elysia orange und betreibt keine Photosynthese mehr.",
+        "Ob die Schnecken auch Algengene übernommen haben, wurde lange diskutiert, frühere Berichte darüber sind umstritten."
+      ],
+      "sources": [
+        {
+          "title": "Solar-Powered Slug Steals Chloroplasts and Stores Them for Emergency Food",
+          "site": "Scientific American · scientificamerican.com",
+          "url": "https://www.scientificamerican.com/article/solar-powered-slug-steals-chloroplasts-and-stores-them-for-emergency-food/"
+        },
+        {
+          "title": "Stealing a superpower",
+          "site": "Harvard Gazette · news.harvard.edu",
+          "url": "https://news.harvard.edu/gazette/story/2025/06/stealing-a-superpower"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "Physik",
+      "fact": "Das Sonnenlicht von heute wurde vor Zehntausenden Jahren im Sonnenkern erzeugt.",
+      "lead": "Die Energie braucht vom Kern bis an die Oberfläche je nach Modell rund 40.000 bis 170.000 Jahre, für den Rest bis zur Erde nur gut acht Minuten.",
+      "widget": "Sonnenlicht ist Zehntausende Jahre alt.",
+      "widgetSub": "Vom Kern bis zur Oberfläche, dann 8 Minuten zu uns.",
+      "text": "Im dichten Sonneninneren kommt ein Photon nur winzige Strecken weit, bevor es absorbiert und in zufälliger Richtung wieder ausgesendet wird. Die Energie torkelt so in einer Art Zufallsweg nach außen. Wie lange das dauert, lässt sich nicht messen, sondern nur aus Sonnenmodellen berechnen. NASA nennt etwa 40.000 Jahre, ein oft zitiertes Modell von 1992 kommt auf rund 170.000 Jahre, Lehrbücher geben 100.000 bis eine Million Jahre an. Danach reist das Licht in etwa 499 Sekunden die rund 150 Millionen Kilometer zur Erde.",
+      "points": [
+        "Die lange Spanne zeigt, wie stark das Ergebnis vom Modell des Sonneninneren abhängt.",
+        "Das Photon, das dich trifft, ist nicht dasselbe, das im Kern entstand: Die Energie wird unterwegs unzählige Male weitergereicht.",
+        "Im äußeren Teil der Sonne übernimmt Konvektion den Transport, ähnlich wie kochendes Wasser."
+      ],
+      "sources": [
+        {
+          "title": "Origin of Light",
+          "site": "NASA Scientific Visualization Studio · svs.gsfc.nasa.gov",
+          "url": "https://svs.gsfc.nasa.gov/11084"
+        },
+        {
+          "title": "Sun's energy takes 170,000 years to escape",
+          "site": "Science Blog · scienceblog.com",
+          "url": "https://scienceblog.com/sun-energy-170000-years-radiative-zone/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "category": "Wirtschaft",
+      "fact": "Monopoly geht auf ein Spiel zurück, das vor Monopolen warnen sollte.",
+      "lead": "Elizabeth Magie ließ sich 1904 „The Landlord's Game“ patentieren, Parker Brothers kaufte ihr das Patent 1935 für 500 Dollar ab.",
+      "widget": "Monopoly sollte ursprünglich vor Monopolen warnen.",
+      "widgetSub": "Erfunden von Lizzie Magie, Patent von 1904.",
+      "text": "Magie war Anhängerin des Ökonomen Henry George, der eine Steuer auf Bodenwerte forderte. Ihr Spiel hatte zwei Regelsätze: Bei den Monopol-Regeln ruiniert einer alle anderen, bei den Prosperity-Regeln profitieren alle, wenn einer reicher wird. Das Spiel verbreitete sich über Jahrzehnte selbstgebastelt weiter. Charles Darrow verkaufte 1935 eine Version davon an Parker Brothers und galt lange als Erfinder. Magie bekam für ihr Patent nur 500 Dollar und keine Tantiemen.",
+      "points": [
+        "Das Patent hatte die Nummer 748.626 und wurde am 5. Januar 1904 erteilt.",
+        "Darrow wurde als erster Brettspiel-Millionär bekannt.",
+        "Magie war bei der Patenterteilung 37 Jahre alt."
+      ],
+      "sources": [
+        {
+          "title": "Lizzie Magie and the history of Monopoly",
+          "site": "British Library · bl.uk",
+          "url": "https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly"
+        },
+        {
+          "title": "Monopoly Was Designed to Teach the 99% About Income Inequality",
+          "site": "History · history.com",
+          "url": "https://www.history.com/articles/monopoly-game-inventor-elizabeth-magie"
+        }
+      ]
     }
   ]
 }
