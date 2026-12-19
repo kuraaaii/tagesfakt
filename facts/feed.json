@@ -383,6 +383,186 @@
           "url": "https://www.history.com/articles/monopoly-game-inventor-elizabeth-magie"
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "category": "Molekularbiologie",
+      "fact": "Das Herz jedes Ribosoms ist kein Protein, sondern RNA.",
+      "lead": "Die Atomstruktur der großen Ribosomen-Untereinheit von 2000 zeigte: Am Ort, wo Peptidbindungen entstehen, gibt es praktisch kein Protein.",
+      "widget": "Proteine werden von RNA gebaut, nicht von Proteinen.",
+      "widgetSub": "Das Ribosom ist ein Ribozym.",
+      "text": "Ribosomen bestehen aus RNA und Dutzenden Proteinen, und lange nahm man an, dass die Proteine die eigentliche Arbeit machen. Im August 2000 erschien in Science die Struktur der großen Untereinheit des Archaeons Haloarcula marismortui mit 2,4 Ångström Auflösung. Sie zeigte, dass das Peptidyltransferase-Zentrum, das aktive Zentrum, aus ribosomaler RNA besteht. Damit ist das Ribosom ein Ribozym, also ein Enzym aus RNA. Das gilt als starkes Indiz für eine frühe RNA-Welt, in der RNA zugleich Erbinformation und Katalysator war.",
+      "points": [
+        "Jedes Protein in deinem Körper wurde also letztlich von einem RNA-Enzym zusammengeknüpft.",
+        "Thomas Steitz, einer der Köpfe hinter der Struktur, fasst es so zusammen: Ribosomen enthalten rRNA, weil das Ribosom ein Ribozym ist.",
+        "In der Nähe des aktiven Zentrums fand man nur etwas schlecht geordnetes Protein, das an der Schlussfolgerung nichts ändert."
+      ],
+      "sources": [
+        {
+          "title": "The Roles of RNA in the Synthesis of Protein",
+          "site": "Cold Spring Harbor Perspectives in Biology · nih.gov",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3220363"
+        },
+        {
+          "title": "A structural understanding of the dynamic ribosome machine",
+          "site": "Nature Reviews Molecular Cell Biology · nature.com",
+          "url": "https://www.nature.com/articles/nrm2352"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "Weltall",
+      "fact": "Auf dem Mars sind Sonnenuntergänge blau.",
+      "lead": "Der Rover Curiosity fotografierte am 15. April 2015 im Gale-Krater einen Sonnenuntergang mit bläulichem Schein um die Sonne.",
+      "widget": "Auf dem Mars sind Sonnenuntergänge blau.",
+      "widgetSub": "Schuld ist der feine Marsstaub.",
+      "text": "Auf der Erde streuen Luftmoleküle das blaue Licht weg, deshalb wirken Sonnenuntergänge bei uns rot. Auf dem Mars bestimmt dagegen feiner Staub die Farbe des Himmels. Die Staubteilchen haben gerade die richtige Größe, damit blaues Licht die Atmosphäre etwas besser durchdringt als andere Farben. Steht die Sonne tief, sieht man deshalb einen blauen Hof um sie herum, während der restliche Himmel gelb bis orange bleibt. Tagsüber dominiert dagegen die rostrote Farbe des Staubs.",
+      "points": [
+        "Curiosity nahm die Serie mit der Mastcam in knapp sieben Minuten auf.",
+        "Es war der erste Sonnenuntergang, den der Rover in Farbe aufnahm.",
+        "Die Erklärung stammt vom Planetenforscher Mark Lemmon aus dem Curiosity-Team."
+      ],
+      "sources": [
+        {
+          "title": "NASA's Curiosity Sees Blue Sunset On Mars",
+          "site": "NASA Scientific Visualization Studio · nasa.gov",
+          "url": "https://svs.gsfc.nasa.gov/11875"
+        },
+        {
+          "title": "A blue sunset on the Red Planet",
+          "site": "Christian Science Monitor · csmonitor.com",
+          "url": "https://www.csmonitor.com/Science/2015/0511/A-blue-sunset-on-the-Red-Planet-animation"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "category": "Chemie",
+      "fact": "Das Edelgas Xenon ist ein zugelassenes Narkosemittel.",
+      "lead": "Xenon geht keine chemischen Bindungen ein und betäubt trotzdem: Deutschland ließ es 2005 als Anästhetikum zu, 2007 folgte ganz Europa.",
+      "widget": "Das Edelgas Xenon kann dich in Narkose versetzen.",
+      "widgetSub": "In Europa seit 2007 als Narkosegas zugelassen.",
+      "text": "Edelgase gelten als chemisch träge, Xenon bildet im Körper keine kovalenten Bindungen. Es lagert sich aber über schwache Van-der-Waals-Kräfte an Proteine an und blockiert so vor allem den NMDA-Rezeptor an der Glycin-Bindestelle. Schon 1946 zeigten Versuche an Mäusen eine narkotische Wirkung, und Anfang der 1950er Jahre wurde erstmals ein Mensch mit Xenon narkotisiert. Durchgesetzt hat es sich kaum, weil es teuer ist: Man gewinnt es nur aus verflüssigter Luft.",
+      "points": [
+        "Eine Narkose von zwei Stunden kostet mit Xenon laut einer Übersichtsarbeit rund 300 Dollar, mit üblichen Gasen etwa 10 Dollar.",
+        "Wegen des Preises braucht man spezielle Geräte mit geschlossenem Kreislauf, damit kein Gas verloren geht.",
+        "Russland ließ Xenon schon im Jahr 2000 zu."
+      ],
+      "sources": [
+        {
+          "title": "Bench-to-bedside review: Molecular pharmacology and clinical use of inert gases in anesthesia and neuroprotection",
+          "site": "Critical Care · nih.gov",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2945072"
+        },
+        {
+          "title": "Xenon as an anesthetic (Review)",
+          "site": "Medical Gas Research · springer.com",
+          "url": "https://link.springer.com/article/10.1186/2045-9912-3-4"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "category": "Biologie",
+      "fact": "Ein Rädertierchen überlebte 24.000 Jahre eingefroren im Permafrost.",
+      "lead": "Forschende tauten Bdelloide Rädertierchen aus sibirischem Permafrost auf, die per Radiokarbon auf rund 24.000 Jahre datiert wurden, und sie vermehrten sich wieder.",
+      "widget": "Ein Tier überlebte 24.000 Jahre im Eis.",
+      "widgetSub": "Danach klonte es sich einfach weiter.",
+      "text": "Die Proben stammen aus Bohrkernen, die nahe dem Fluss Alazeja in Sibirien rund 3,5 Meter tief gezogen wurden. Nach dem Auftauen erwachten die mikroskopisch kleinen Tiere der Gattung Adineta aus einer Art Scheintod und pflanzten sich durch Jungfernzeugung fort, also ohne Männchen. Im Labor froren die Forschenden Dutzende Rädertierchen langsam ein und wieder auf. Sie überstanden sogar die Bildung von Eiskristallen, was auf einen Schutzmechanismus für Zellen und Organe hindeutet. Die Studie erschien 2021 in Current Biology.",
+      "points": [
+        "Zuvor hatte man bereits einen Fadenwurm wiederbelebt, der auf 32.000 bis 42.000 Jahre geschätzt wurde.",
+        "Das Alter wurde über Radiokarbon-Datierung des umgebenden Bodens bestimmt."
+      ],
+      "sources": [
+        {
+          "title": "Arctic rotifers still alive after 24,000 years",
+          "site": "National Science Foundation · nsf.gov",
+          "url": "https://www.nsf.gov/news/arctic-rotifers-still-alive-after-24000-years"
+        },
+        {
+          "title": "Scientists Revive Tiny Animals That Spent 24,000 Years in Ice",
+          "site": "Smithsonian Magazine · smithsonianmag.com",
+          "url": "https://www.smithsonianmag.com/smart-news/scientists-revive-tiny-animals-spent-24000-years-ice-180977928/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "category": "Psychologie",
+      "fact": "Selbst gebastelte Origami-Figuren halten wir für fast so wertvoll wie die von Profis.",
+      "lead": "Im Experiment boten Bastler im Schnitt 23 Cent für ihr eigenes Origami, Unbeteiligte nur 5 Cent, für Experten-Origami 27 Cent.",
+      "widget": "Was wir selbst bauen, halten wir für wertvoller.",
+      "widgetSub": "Der IKEA-Effekt, gemessen mit Origami.",
+      "text": "Michael Norton, Daniel Mochon und Dan Ariely nannten das 2012 den IKEA-Effekt: Eigene Arbeit steigert den Wert, den wir einer Sache beimessen. Wer eine IKEA-Box selbst zusammengebaut hatte, bot im Schnitt 78 Cent dafür, wer eine fertige bekam, nur 48 Cent, also 63 Prozent weniger. Entscheidend ist, dass man die Sache auch fertigstellt. Wer den Aufbau nicht vollenden durfte, bot im Schnitt nur 59 Cent statt 1,46 Dollar. Die Liebe zur eigenen Arbeit entsteht also erst, wenn sie erfolgreich ist.",
+      "points": [
+        "Die Studie erschien im Journal of Consumer Psychology.",
+        "Wer Lego baute und es gleich wieder zerlegen musste, zeigte keinen deutlichen Effekt mehr.",
+        "Der Effekt trat auch bei Menschen auf, die sich selbst gar nicht als Heimwerker sehen."
+      ],
+      "sources": [
+        {
+          "title": "The IKEA Effect: When Labor Leads to Love",
+          "site": "Harvard DASH · harvard.edu",
+          "url": "https://dash.harvard.edu/bitstream/handle/1/12136084/norton%20mochon%20ariely%20third%20round[1].pdf"
+        },
+        {
+          "title": "The IKEA effect: how we value the fruits of our labour",
+          "site": "QUT · qut.edu.au",
+          "url": "https://www.qut.edu.au/insights/business/the-ikea-effect-how-we-value-the-fruits-of-our-labour-over-instant-gratification"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "category": "Geschichte",
+      "fact": "Schweden hatte 1712 einen 30. Februar.",
+      "lead": "Nach einer verpatzten Kalenderreform fügte Schweden 1712 zwei Schalttage ein, und so gab es einmalig einen 30. Februar.",
+      "widget": "Schweden hatte 1712 einen 30. Februar.",
+      "widgetSub": "Folge einer verpatzten Kalenderreform.",
+      "text": "Schweden wollte vom julianischen auf den gregorianischen Kalender umsteigen und ließ dafür den Schalttag 1700 aus. Danach vergaß man den Plan offenbar: 1704 und 1708 blieben aus Versehen Schaltjahre. Damit passte Schweden weder zum einen noch zum anderen Kalender. Also kehrte man zum julianischen Kalender zurück und schob 1712 zwei Schalttage ein, woraus der 30. Februar entstand.",
+      "points": [
+        "Ein schwedischer Almanach von 1712 führt den Tag mit dem Vermerk „Tillökad“, also „hinzugefügt“.",
+        "In der Pfarrei St. Petri in Ystad ist eine Hochzeit am 30. Februar 1712 belegt.",
+        "Auch der sowjetische Revolutionskalender kannte 1930 und 1931 einen 30. Februar, im Alltag wurde er aber kaum genutzt."
+      ],
+      "sources": [
+        {
+          "title": "February 30",
+          "site": "timeanddate · timeanddate.com",
+          "url": "https://www.timeanddate.com/date/february-30.html"
+        },
+        {
+          "title": "February 30th",
+          "site": "Claus Tøndering · tondering.dk",
+          "url": "https://tondering.dk/article/en/calendar/60-30feb.php"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "category": "Geologie",
+      "fact": "Das älteste bekannte Stück Erde ist ein Kristall, kleiner als ein Sandkorn.",
+      "lead": "Ein Zirkon aus den Jack Hills in Westaustralien ist 4,374 Milliarden Jahre alt, plus minus 6 Millionen Jahre.",
+      "widget": "Das älteste Stück Erde ist kleiner als ein Sandkorn.",
+      "widgetSub": "Ein 4,4 Milliarden Jahre alter Zirkon.",
+      "text": "Der Kristall ist nur etwa 0,4 Millimeter lang und stammt aus den Jack Hills nördlich von Perth. Datiert wird er über den Zerfall von Uran zu Blei. Kritiker meinten, Bleiatome könnten im Kristall wandern und ihn älter erscheinen lassen. Das Team um John Valley kartierte deshalb einzelne Atome und fand, dass sich das Blei kaum bewegt hat. Der Zirkon entstand also nur einige zehn Millionen Jahre nach dem Einschlag, der den Mond schuf, und spricht für eine früh gebildete Erdkruste.",
+      "points": [
+        "Die Studie erschien 2014 in Nature Geoscience.",
+        "Nach Einschätzung der NASA bildeten sich solche Kristalle in Gegenwart von flüssigem Wasser."
+      ],
+      "sources": [
+        {
+          "title": "At 4.4 Billion Years Old, Oz Crystals Confirmed As World's Oldest",
+          "site": "NPR · npr.org",
+          "url": "https://www.npr.org/2014/02/24/280888059/at-4-4-billion-years-old-oz-crystals-confirmed-as-worlds-oldest"
+        },
+        {
+          "title": "This Little Gem Is the Oldest Piece of the Earth We've Ever Found",
+          "site": "Smithsonian Magazine · smithsonianmag.com",
+          "url": "https://www.smithsonianmag.com/smart-news/little-gem-oldest-piece-earth-weve-ever-found-180949869/"
+        }
+      ]
     }
   ]
 }
